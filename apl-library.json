@@ -1,20 +1,20 @@
 {
-  "name": "ai_skillforge",
-  "package": "ai-skillforge",
-  "version": "1.0.0",
-  "title": "مكتبة ai_skillforge — مكتبة skillforge للغة APL للغة APL",
-  "description": "مكتبة skillforge للغة APL. كلمات عربية للغة APL تلف حزمة skillforge.",
-  "entry": "ai_skillforge_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ai-skillforge"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ai_skillforge"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ai_skillforge"
+ "name": "ai_skillforge",
+ "package": "ai-skillforge",
+ "version": "1.0.0",
+ "title": "مكتبة ai_skillforge للغة APL",
+ "description": "مكتبة skillforge للغة APL. كلمات عربية للغة APL تلف حزمة skillforge.",
+ "entry": "ai_skillforge_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ai-skillforge"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ai_skillforge"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ai_skillforge"
 }
